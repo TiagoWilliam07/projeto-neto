@@ -1,9 +1,17 @@
-{
-  "name": "projeto",
+  {
+  "name": "projeto_i",
   "version": "1.0.0",
-  "description": "",
+  "description": "meu primeiro npm",
+  "homepage": "https://github.com/TiagoWilliam07/projeto-neto",
+  "bugs": {
+    "url": "https://github.com/TiagoWilliam07/projeto-neto/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TiagoWilliam07/projeto-neto/tree/main"
+  },
   "license": "ISC",
-  "author": "",
+  "author": "Tiago William Valeriano Pereira",
   "type": "commonjs",
   "main": "app.js",
   "scripts": {
@@ -12,7 +20,7 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "nodemon": "^3.1.14"
-  },
-  "devDependencies": {}
+    "mysql2": "^3.18.2",
+    "nodemon": "3.1.14"
+  }
 }
